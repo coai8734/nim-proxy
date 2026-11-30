@@ -38,6 +38,7 @@ const MODEL_MAPPING = {
   'gemini-pro': 'moonshotai/kimi-k2.5',
   'nemotron-3-ultra': 'nvidia/nemotron-3-ultra-550b-a55b',
   'mistralai': 'mistralai/mistral-large-4-1t-a52b',
+  'glm-5-3-flash': 'z-ai/glm-5.3-flash',
 };
 
 // Root endpoint
