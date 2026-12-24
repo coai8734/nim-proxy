@@ -44,6 +44,7 @@ const MODEL_MAPPING = {
   'Nemotron-3-super': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'nemotron-3-nano': 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning',
   'Nemotron-3-decision': 'nvidia/nemotron-3.5-decision-8b',
+  'Qwen4-35B-A3B': 'qwen/qwen4-35b-a3b',
 };
 
 // Root endpoint
