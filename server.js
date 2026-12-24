@@ -43,6 +43,7 @@ const MODEL_MAPPING = {
   'Kimi-k3.1': 'moonshotai/kimi-k3.1-pro',
   'Nemotron-3-super': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
   'nemotron-3-nano': 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning',
+  'Nemotron-3-decision': 'nvidia/nemotron-3.5-decision-8b',
 };
 
 // Root endpoint
