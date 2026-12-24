@@ -41,7 +41,8 @@ const MODEL_MAPPING = {
   'glm-5-3-flash': 'z-ai/glm-5.3-flash',
   'minimax-m3.1': 'minimaxai/minimax-m3.1-flash',
   'Kimi-k3.1': 'moonshotai/kimi-k3.1-pro',
-  
+  'Nemotron-3-super': 'nvidia/nemotron-3.5-super-vl-120b-a12b',
+  'nemotron-3-nano': 'nvidia/nemotron-3-nano-omni-30b-a3b-reasoning',
 };
 
 // Root endpoint
